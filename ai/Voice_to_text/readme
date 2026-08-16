@@ -1,0 +1,3 @@
+uvicorn app:app --host 0.0.0.0 --port 8000 --reload
+http://172.20.10.2:8000/processVoiceComplaint
+uvicorn app:app --reload

@@ -1,0 +1,13 @@
+# GPS radius (meters)
+GPS_RADIUS = 250
+
+TEXT_WEIGHT = 0.50
+GPS_WEIGHT = 0.20
+IMAGE_WEIGHT = 0.30
+
+
+# Duplicate threshold
+SIMILARITY_THRESHOLD = 0.85
+
+
+
